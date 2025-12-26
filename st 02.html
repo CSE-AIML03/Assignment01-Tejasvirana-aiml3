@@ -1,13 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Student Profile Card - Flexbox</title>
+<title>Student Profile Card</title>
 <style>
     body{
         font-family: Arial;
-        background:#c5ccd4;
         display:flex;
         justify-content:center;
         align-items:center;
@@ -16,19 +13,16 @@
     }
 
     .card{
-        background:#c3aeae;
         width:300px;
         padding:20px;
         border-radius:10px;
-        box-shadow:0 0 10px rgba(0,0,0,0.1);
         display:flex;                 
-        flex-direction:column;        
-        justify-content:center;       
-        align-items:center;           
+        flex-direction:column;                          
         text-align:center;
     }
 
     .card img{
+        align:center;
         width:120px;
         height:120px;
         border-radius:50%;
@@ -39,7 +33,7 @@
     .details{
         display:flex;
         flex-direction:column;
-        gap:6px;
+        
     }
 </style>
 </head>
